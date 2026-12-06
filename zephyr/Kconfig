@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: Apache-2.0
+config STICKS3_STAGE1
+    bool "StickS3 K150 two-button BLE split peripheral"
+    depends on BOARD_STICKS3_K150
+    select ZMK_SPLIT
+    select ZMK_BLE
+    help
+      Send the two on-board button positions to a ZMK BLE split central.

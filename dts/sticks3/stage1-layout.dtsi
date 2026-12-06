@@ -1,0 +1,10 @@
+#include <dt-bindings/zmk/matrix_transform.h>
+/ {
+    chosen { zmk,kscan = &scan; zmk,matrix-transform = &key_positions; };
+    key_positions: transform {
+        compatible = "zmk,matrix-transform";
+        rows = <1>;
+        columns = <2>;
+        map = <RC(0,0) RC(0,1)>;
+    };
+};

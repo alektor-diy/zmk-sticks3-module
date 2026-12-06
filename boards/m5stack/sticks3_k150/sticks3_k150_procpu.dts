@@ -1,0 +1,31 @@
+/*
+ * Copyright (c) 2026 Hsiu-Chi Tsai
+ * SPDX-License-Identifier: Apache-2.0
+ */
+/dts-v1/;
+#include <espressif/esp32s3/esp32s3_pico_n8r8.dtsi>
+#include <espressif/partitions_0x0_default_8M.dtsi>
+/ {
+    model = "M5Stack StickS3 K150 PROCPU";
+    compatible = "m5stack,sticks3";
+    chosen {
+        zephyr,sram = &sram1;
+        zephyr,console = &usb_serial;
+        zephyr,flash = &flash0;
+        zephyr,code-partition = &slot0_partition;
+        zephyr,bt-hci = &esp32_bt_hci;
+    };
+};
+&usb_serial { status = "okay"; };
+&gpio0 { status = "okay"; };
+&trng0 { status = "okay"; };
+&esp32_bt_hci { status = "okay"; };
+
+#include <sticks3/stage1-layout.dtsi>
+/ {
+    scan: scan {
+        compatible = "zmk,kscan-gpio-direct";
+        input-gpios = <&gpio0 11 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+                      <&gpio0 12 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+    };
+};

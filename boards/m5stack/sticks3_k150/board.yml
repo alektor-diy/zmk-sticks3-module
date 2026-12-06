@@ -1,0 +1,6 @@
+board:
+  name: sticks3_k150
+  full_name: M5Stack StickS3 K150
+  vendor: m5stack
+  socs:
+    - name: esp32s3

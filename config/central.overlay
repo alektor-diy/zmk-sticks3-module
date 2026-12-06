@@ -1,0 +1,9 @@
+#include <sticks3/stage1-layout.dtsi>
+/ {
+    scan: scan {
+        compatible = "zmk,kscan-mock";
+        rows = <1>;
+        columns = <2>;
+        events = <>;
+    };
+};
