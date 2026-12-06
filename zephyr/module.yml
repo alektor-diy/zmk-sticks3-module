@@ -1,0 +1,6 @@
+name: sticks3-stage1
+build:
+  kconfig: zephyr/Kconfig
+  settings:
+    board_root: .
+    dts_root: .

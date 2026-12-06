@@ -1,0 +1,6 @@
+board:
+  name: xiao_nrf52840_plus
+  full_name: Seeed Studio XIAO nRF52840 Plus
+  vendor: seeed
+  socs:
+    - name: nrf52840

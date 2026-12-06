@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
+
+if BOARD_STICKS3_K150
+
+# The ESP32 interrupt allocator needs a heap even without the BLE controller.
+config HEAP_MEM_POOL_SIZE
+    default 4096 if !BT_ESP32
+
+endif

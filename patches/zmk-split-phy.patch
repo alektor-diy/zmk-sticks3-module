@@ -1,0 +1,15 @@
+diff --git a/app/src/split/Kconfig b/app/src/split/Kconfig
+index 00ce084..344c8cd 100644
+--- a/app/src/split/Kconfig
++++ b/app/src/split/Kconfig
+@@ -13,8 +13,8 @@ config ZMK_SPLIT_BLE
+     bool "BLE Split"
+     default y
+     depends on ZMK_BLE
+-    select BT_USER_PHY_UPDATE
+-    select BT_AUTO_PHY_UPDATE
++    select BT_USER_PHY_UPDATE if BT_PHY_UPDATE
++    select BT_AUTO_PHY_UPDATE if BT_PHY_UPDATE
+ 
+ config ZMK_SPLIT_WIRED
+     bool "Wired Split"
